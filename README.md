@@ -94,6 +94,7 @@ Table of Contents
 
 
 ## Continuous Integration and Continuous Deployment
+- [BloodSugar](https://github.com/z99wE/BloodSugar) - Release tooling for Blood programs: one git tag cross-builds macOS, Linux and Windows and publishes to npm, Homebrew, Scoop and checksum-verified installers.
 ###### [Go to top](#table-of-contents)
 
 [Abstruse](https://abstruse.bleenco.io/) ([`Opensource`](https://github.com/bleenco/abstruse)) A Continuous Integration platform requiring zero or minimal configuration to get started, providing safe testing and deployment environment using Docker containers.
